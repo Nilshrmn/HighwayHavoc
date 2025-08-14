@@ -1,0 +1,92 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\nils-\\Desktop\\Schule\\herrmann\\highwayhavoc(spiel)\\Highwayhavoc\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{729E5F6A-DAD7-40CA-9C7F-4DB7E885A455}|Highwayhavoc\\Highwayhavoc.csproj|c:\\users\\nils-\\desktop\\schule\\herrmann\\highwayhavoc(spiel)\\highwayhavoc\\highwayhavoc\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{729E5F6A-DAD7-40CA-9C7F-4DB7E885A455}|Highwayhavoc\\Highwayhavoc.csproj|solutionrelative:highwayhavoc\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{729E5F6A-DAD7-40CA-9C7F-4DB7E885A455}|Highwayhavoc\\Highwayhavoc.csproj|C:\\Users\\nils-\\Desktop\\Schule\\herrmann\\highwayhavoc(spiel)\\Highwayhavoc\\highwayhavoc\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{729E5F6A-DAD7-40CA-9C7F-4DB7E885A455}|Highwayhavoc\\Highwayhavoc.csproj|solutionrelative:highwayhavoc\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{729E5F6A-DAD7-40CA-9C7F-4DB7E885A455}|Highwayhavoc\\Highwayhavoc.csproj|C:\\Users\\nils-\\Desktop\\Schule\\herrmann\\highwayhavoc(spiel)\\Highwayhavoc\\highwayhavoc\\properties\\resources.resx||{FF4D6ACA-9352-4A5F-821E-F4D6EBDCAB11}",
+      "RelativeMoniker": "D:0:0:{729E5F6A-DAD7-40CA-9C7F-4DB7E885A455}|Highwayhavoc\\Highwayhavoc.csproj|solutionrelative:highwayhavoc\\properties\\resources.resx||{FF4D6ACA-9352-4A5F-821E-F4D6EBDCAB11}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{729E5F6A-DAD7-40CA-9C7F-4DB7E885A455}|Highwayhavoc\\Highwayhavoc.csproj|C:\\Users\\nils-\\Desktop\\Schule\\herrmann\\highwayhavoc(spiel)\\Highwayhavoc\\highwayhavoc\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{729E5F6A-DAD7-40CA-9C7F-4DB7E885A455}|Highwayhavoc\\Highwayhavoc.csproj|solutionrelative:highwayhavoc\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Form1.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\nils-\\Desktop\\Schule\\herrmann\\highwayhavoc(spiel)\\Highwayhavoc\\Highwayhavoc\\Form1.Designer.cs",
+              "RelativeDocumentMoniker": "Highwayhavoc\\Form1.Designer.cs",
+              "ToolTip": "C:\\Users\\nils-\\Desktop\\Schule\\herrmann\\highwayhavoc(spiel)\\Highwayhavoc\\Highwayhavoc\\Form1.Designer.cs",
+              "RelativeToolTip": "Highwayhavoc\\Form1.Designer.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABYAAAAIAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-21T12:33:41.298Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Resources.resx",
+              "DocumentMoniker": "C:\\Users\\nils-\\Desktop\\Schule\\herrmann\\highwayhavoc(spiel)\\Highwayhavoc\\Highwayhavoc\\Properties\\Resources.resx",
+              "RelativeDocumentMoniker": "Highwayhavoc\\Properties\\Resources.resx",
+              "ToolTip": "C:\\Users\\nils-\\Desktop\\Schule\\herrmann\\highwayhavoc(spiel)\\Highwayhavoc\\Highwayhavoc\\Properties\\Resources.resx",
+              "RelativeToolTip": "Highwayhavoc\\Properties\\Resources.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2024-06-21T13:01:54.396Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\nils-\\Desktop\\Schule\\herrmann\\highwayhavoc(spiel)\\Highwayhavoc\\Highwayhavoc\\Form1.cs",
+              "RelativeDocumentMoniker": "Highwayhavoc\\Form1.cs",
+              "ToolTip": "C:\\Users\\nils-\\Desktop\\Schule\\herrmann\\highwayhavoc(spiel)\\Highwayhavoc\\Highwayhavoc\\Form1.cs",
+              "RelativeToolTip": "Highwayhavoc\\Form1.cs",
+              "ViewState": "AQIAAFkAAAAAAAAAAAAIwJ0AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-21T12:28:46.8Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs [Entwurf]",
+              "DocumentMoniker": "C:\\Users\\nils-\\Desktop\\Schule\\herrmann\\highwayhavoc(spiel)\\Highwayhavoc\\Highwayhavoc\\Form1.cs",
+              "RelativeDocumentMoniker": "Highwayhavoc\\Form1.cs",
+              "ToolTip": "C:\\Users\\nils-\\Desktop\\Schule\\herrmann\\highwayhavoc(spiel)\\Highwayhavoc\\Highwayhavoc\\Form1.cs [Entwurf]",
+              "RelativeToolTip": "Highwayhavoc\\Form1.cs [Entwurf]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-10T06:29:30.241Z",
+              "EditorCaption": " [Entwurf]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
